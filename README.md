@@ -6,7 +6,7 @@ Free Fire headshot overlay mod — gesture injection via Accessibility Service +
 
 1. Fork/push this project to a GitHub repo
 2. Go to **Actions** tab → Run **Build FF Headshot APK**
-3. Download the APK from **Artifacts** when done
+3. Download the APK from **Artifacts** when done. 
 
 ## How to Install
 
@@ -66,3 +66,4 @@ app/src/main/java/com/ff/headshot/
   ShizukuHelper.kt         — Privileged shell via Shizuku
   GameLauncher.kt          — Auto-launch Free Fire
 ```
+
